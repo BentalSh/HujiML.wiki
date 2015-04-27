@@ -5,4 +5,4 @@
 
 ### How to join a contest and the team
 * Sign up at https://www.kaggle.com/account/register or login
-* Go to the first contest homepage: https://www.kaggle.com/c/digit-recognizer
+* Remind me (ifthag) to send you an invitation by mail
